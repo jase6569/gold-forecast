@@ -1,48 +1,48 @@
 {
- "generated_utc": "2026-12-01T10:50+00:00",
- "price_date": "2026-12-01",
+ "generated_utc": "2026-12-02T17:26+00:00",
+ "price_date": "2026-12-02",
  "selftest": false,
  "call": "NO STRONG VIEW",
  "strength": "",
- "prob_up_tomorrow": 0.4816,
- "prob_up_5d": 0.5239,
+ "prob_up_tomorrow": 0.4895,
+ "prob_up_5d": 0.542,
  "backtest_right_tomorrow": null,
  "backtest_right_5d": 0.5388007054673721,
  "price": {
-  "per_oz": 2810.08,
-  "per_gram": 90.35,
-  "change_pct": 0.39
+  "per_oz": 2819.22,
+  "per_gram": 90.64,
+  "change_pct": 1.34
  },
  "today": [
-  "Gold rose 0.3% in dollars and the pound weakened 0.1%, so in pounds gold rose 0.4%."
+  "Gold rose 1.1% in dollars and the pound weakened 0.3%, so in pounds gold rose 1.3%."
  ],
  "reasons": [
-  "Close within day's range +0.89, pointing down",
-  "Today's move +0.4%, pointing down",
-  "Gap to 5-day average +1.7%, pointing down"
+  "Today's move +1.3%, pointing down",
+  "Gold in dollars, today +1.1%, pointing up",
+  "Close within day's range +0.65, pointing down"
  ],
  "levels": {
   "high_20d": 100.05,
   "low_20d": 83.99,
-  "sma50": 97.4,
-  "sma200": 105.64,
+  "sma50": 97.08,
+  "sma200": 105.51,
   "high_52w": 130.32
  },
  "ranges": {
   "h1": {
-   "lo": 88.61,
-   "hi": 92.45
+   "lo": 88.92,
+   "hi": 92.72
   },
   "h5": {
-   "lo": 86.82,
-   "hi": 95.47
+   "lo": 87.15,
+   "hi": 95.71
   }
  },
  "ranges_hit": {
   "h1": 0.751944502837923,
   "h5": 0.7452135493372607
  },
- "atr_pct": 0.03196,
+ "atr_pct": 0.03278,
  "plan": {
   "window_days": 5,
   "rule": {
@@ -64,89 +64,85 @@
    "current_lo": 0.4813224172835295
   }
  },
- "rsi14": 42.1,
+ "rsi14": 43.6,
  "mastermelt": {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "ok": true,
-  "pct_of_spot": 96.3,
+  "pct_of_spot": 96.0,
   "prices": {
-   "9ct": 32.63,
-   "14ct": 50.91,
-   "18ct": 65.27,
-   "22ct": 79.7,
-   "24ct": 87.02
+   "9ct": 32.61,
+   "14ct": 50.87,
+   "18ct": 65.22,
+   "22ct": 79.66,
+   "24ct": 86.97
   },
   "tomorrow": {
    "9ct": [
-    32.0,
-    33.39
+    31.99,
+    33.36
    ],
    "14ct": [
-    49.93,
-    52.09
+    49.91,
+    52.04
    ],
    "18ct": [
-    64.02,
-    66.79
+    63.99,
+    66.71
    ],
    "22ct": [
-    78.17,
-    81.55
+    78.15,
+    81.49
    ],
    "24ct": [
-    85.35,
-    89.04
+    85.32,
+    88.96
    ]
   }
  },
  "news": {
   "tone": "neutral",
-  "summary": "Headlines are mixed: some report dollar strength and rate\u2011hike fears weighing on gold, while others note recent weekly gains and rebounds. Given the conflicting signals, the short\u2011term direction is unclear.",
+  "summary": "Headlines are mixed: some report gold holding weekly gains while others note falls and pressure. Coverage centres on rate expectations, dollar strength and geopolitical or regional demand weakness.",
   "drivers": [
-   "Strong dollar and Fed rate\u2011hike bets",
-   "Recent weekly rebound and rebound headlines",
-   "Ongoing monthly decline / market pressure"
+   "Fed rate-hike expectations",
+   "Strong US dollar / US payrolls",
+   "Geopolitical tensions and regional price weakness"
   ],
   "headlines": [
    {
-    "title": "Gold prices slip as strong dollar, Fed hike bets weigh",
+    "title": "Gold price today on December 02, 2026",
     "source": "www.bing.com",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ea650e70c490ba43e264507c05670&url=https%3a%2f%2fwww.cnbc.com%2f2026%2f12%2f01%2fgold-prices-metal-federal-reserve-dollar.html&c=3810026444472335537&mkt=en-us"
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1054b4fae14c2487e2a5be8e774c13&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2feconomy%2fgold-price-today-on-december-02-2026%2far-AA2iHjLf&c=17453734033975083929&mkt=en-us"
    },
    {
-    "title": "Gold price today on November 30, 2026",
+    "title": "December 9 Fed Rate Hike Has a Liquidity Twist For Crypto, Gold, and Stocks",
     "source": "www.bing.com",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ea650e70c490ba43e264507c05670&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fmoney%2fgold-price-today-on-november-30-2026%2far-AA2ixMBd&c=12240921988713212394&mkt=en-us"
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1054b4fae14c2487e2a5be8e774c13&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fcrypto%2farticles%2fdecember-9-fed-rate-hike-160000777.html&c=6693623167314304753&mkt=en-us"
    },
    {
-    "title": "The price of gold today, Nov. 30, 2026 \u2014 and the best places to buy",
+    "title": "The price of gold today, Dec. 2, 2026 \u2014 and the best places to buy",
     "source": "www.bing.com",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ea650e70c490ba43e264507c05670&url=https%3a%2f%2fwww.cnbc.com%2fselect%2fthe-price-of-gold-today-nov-30-2026%2f&c=2142783477874292150&mkt=en-us"
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1054b4fae14c2487e2a5be8e774c13&url=https%3a%2f%2fwww.cnbc.com%2fselect%2fthe-price-of-gold-today-dec-2-2026%2f&c=14273771938449815755&mkt=en-us"
    },
    {
-    "title": "Gold prices today, Monday, November 30, 2026: Gold prices finally post weekly gain despite expected Fed plans",
+    "title": "Gold price today, Wednesday, December 2, 2026: Gold prices hold onto weekly gains for third straight day",
     "source": "www.bing.com",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ea650e70c490ba43e264507c05670&url=https%3a%2f%2ffinance.yahoo.com%2fpersonal-finance%2finvesting%2farticle%2fgold-prices-today-monday-november-30-2026-gold-prices-finally-post-weekly-gain-despite-expected-fed-plans-122231936.html&c=15068741039554199283&mkt=en-us"
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1054b4fae14c2487e2a5be8e774c13&url=https%3a%2f%2ffinance.yahoo.com%2fpersonal-finance%2finvesting%2farticle%2fgold-price-today-wednesday-december-2-2026-gold-prices-hold-onto-weekly-gains-for-third-straight-day-123444305.html&c=4943290339089641924&mkt=en-us"
    },
    {
-    "title": "Gold heads for third monthly drop on higher dollar and rate-hike bets",
+    "title": "Gold price forecast: Will prices fall further or rebound after recent losses? These factors can influence rates",
     "source": "www.bing.com",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ea650e70c490ba43e264507c05670&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2feconomy%2fgold-heads-for-third-monthly-drop-on-higher-dollar-and-rate-hike-bets%2far-AA2iyVTq&c=3816507173899540745&mkt=en-us"
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1054b4fae14c2487e2a5be8e774c13&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fgold-price-forecast-will-prices-fall-further-or-rebound-after-recent-losses-these-factors-can-influence-rates%2far-AA2iGMgU&c=9472191653665707700&mkt=en-us"
    },
    {
-    "title": "Gold price prediction: Can MCX gold rate climb to a new peak in December 2026 after rebounding from 15-month low?",
+    "title": "Gold firms with U.S. payrolls in focus; strong dollar limits gains",
     "source": "www.bing.com",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ea650e70c490ba43e264507c05670&url=https%3a%2f%2fwww.livemint.com%2fmarket%2fcommodities%2fgold-price-prediction-can-mcx-gold-rate-climb-to-a-new-peak-in-december-2026-after-rebounding-from-15-month-low-11796108483832.html&c=8271745670350264256&mkt=en-us"
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1054b4fae14c2487e2a5be8e774c13&url=https%3a%2f%2fwww.cnbc.com%2f2026%2f12%2f02%2fgold-dollar-us-jobs-federal-reserve.html&c=7913171113829337482&mkt=en-us"
    }
   ]
  },
  "news_status": [],
  "events": [],
  "spark": [
-  [
-   "2026-07-27",
-   98.63
-  ],
   [
    "2026-07-28",
    97.72
@@ -501,7 +497,11 @@
   ],
   [
    "2026-12-01",
-   90.35
+   89.43
+  ],
+  [
+   "2026-12-02",
+   90.64
   ]
  ]
 }
