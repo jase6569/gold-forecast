@@ -1,49 +1,48 @@
 {
- "generated_utc": "2026-12-04T11:02+00:00",
+ "generated_utc": "2026-12-05T03:38+00:00",
  "price_date": "2026-12-04",
  "selftest": false,
- "call": "NO STRONG VIEW",
- "strength": "",
- "prob_up_tomorrow": 0.5762,
- "prob_up_5d": 0.5912,
- "backtest_right_tomorrow": 0.5593635250917993,
- "backtest_right_5d": 0.5394932935916542,
+ "call": "LOCK IN",
+ "strength": "Strong",
+ "prob_up_tomorrow": 0.4434,
+ "prob_up_5d": 0.5223,
+ "backtest_right_tomorrow": 0.5377358490566038,
+ "backtest_right_5d": 0.5388007054673721,
  "price": {
-  "per_oz": 2836.27,
-  "per_gram": 91.19,
-  "change_pct": -2.11
+  "per_oz": 2946.29,
+  "per_gram": 94.73,
+  "change_pct": 1.69
  },
  "today": [
-  "Gold fell 2.8% in dollars and the pound weakened 0.7%, so in pounds gold fell 2.1%."
+  "Gold rose 1.3% in dollars and the pound weakened 0.4%, so in pounds gold rose 1.7%."
  ],
  "reasons": [
-  "Today's move -2.1%, pointing up",
-  "Close within day's range +0.11, pointing up",
-  "Gold in dollars, today -2.8%, pointing down",
-  "Big announcement due: USD Average Hourly Earnings m/m. Expect a bigger swing either way"
+  "Today's move +1.7%, pointing down",
+  "Close within day's range +0.99, pointing down",
+  "2-day move +4.1%, pointing down"
  ],
  "levels": {
   "high_20d": 100.05,
   "low_20d": 83.99,
-  "sma50": 96.59,
-  "sma200": 105.24,
+  "sma50": 96.66,
+  "sma200": 105.26,
   "high_52w": 130.32
  },
  "ranges": {
   "h1": {
-   "lo": 89.41,
-   "hi": 93.35
+   "lo": 92.91,
+   "hi": 96.94
   },
   "h5": {
-   "lo": 87.58,
-   "hi": 96.44
+   "lo": 91.02,
+   "hi": 100.12
   }
  },
  "ranges_hit": {
   "h1": 0.751944502837923,
   "h5": 0.7452135493372607
  },
- "atr_pct": 0.03384,
+ "atr_pct": 0.03338,
  "plan": {
   "window_days": 5,
   "rule": {
@@ -65,11 +64,11 @@
    "current_lo": 0.4813224172835295
   }
  },
- "rsi14": 45.6,
+ "rsi14": 53.7,
  "mastermelt": {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "ok": true,
-  "pct_of_spot": 96.4,
+  "pct_of_spot": 92.8,
   "prices": {
    "9ct": 32.97,
    "14ct": 51.44,
@@ -79,86 +78,70 @@
   },
   "tomorrow": {
    "9ct": [
-    32.33,
-    33.75
+    32.34,
+    33.74
    ],
    "14ct": [
-    50.44,
-    52.66
+    50.45,
+    52.64
    ],
    "18ct": [
-    64.66,
-    67.51
+    64.68,
+    67.49
    ],
    "22ct": [
-    78.97,
-    82.45
+    78.99,
+    82.42
    ],
    "24ct": [
-    86.22,
-    90.01
+    86.24,
+    89.99
    ]
   }
  },
  "news": {
   "tone": "neutral",
-  "summary": "Headlines are mixed, showing both sharp falls and short rallies in gold. Coverage highlights interest\u2011rate news, crypto turmoil and stress around pledged jewellery as key influences.",
+  "summary": "Headlines are mixed, reporting both recent gains and sharp falls in gold. Coverage highlights uncertainty around US jobs data, Federal Reserve rate expectations and broader market sell-offs.",
   "drivers": [
-   "Interest\u2011rate outlook (Fed)",
-   "Bitcoin/crypto volatility",
-   "Pledged jewellery / loan auctions"
+   "US jobs data",
+   "Federal Reserve rate expectations",
+   "Broad market sell-offs/volatility"
   ],
   "headlines": [
    {
-    "title": "Gold Price Today on December 03, 2026",
+    "title": "Gold Price Today on December 04, 2026",
     "source": "www.bing.com",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b129db48deb4c5a9eb43e9cfeceb190&url=https%3a%2f%2fwww.usatoday.com%2fstory%2fmoney%2finvesting%2f2026%2f12%2f03%2fgold-price-on-december-03-2026%2f93065124007%2f&c=5021376694368157209&mkt=en-us"
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13871fc5e94ed4a32871c64b4371d7&url=https%3a%2f%2fwww.usatoday.com%2fstory%2fmoney%2finvesting%2f2026%2f12%2f04%2fgold-price-on-december-04-2026%2f93082166007%2f&c=5742039176566781108&mkt=en-us"
    },
    {
-    "title": "The price of gold today, Dec. 3, 2026 \u2014 and the best places to buy",
+    "title": "The price of gold today, Dec. 4, 2026 \u2014 and the best places to buy",
     "source": "www.bing.com",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b129db48deb4c5a9eb43e9cfeceb190&url=https%3a%2f%2fwww.cnbc.com%2fselect%2fthe-price-of-gold-today-dec-3-2026%2f&c=4227622374181514196&mkt=en-us"
-   },
-   {
-    "title": "Gold, Silver Prices Rebound Amid Bitcoin Crash: Peter Schiff Says 'Markets Are Finally Acting Rationally Again'",
-    "source": "www.bing.com",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b129db48deb4c5a9eb43e9cfeceb190&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fcommodities%2farticles%2fgold-silver-prices-rebound-amid-021614798.html&c=15229166406954606365&mkt=en-us"
-   },
-   {
-    "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off",
-    "source": "www.bing.com",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b129db48deb4c5a9eb43e9cfeceb190&url=https%3a%2f%2fwww.msn.com%2fen-au%2fmoney%2feconomy%2fgold-rallies-to-over-2-week-high-on-softer-fed-rate-outlook-crypto-sell-off%2far-AA2iNroe&c=14201670729229399636&mkt=en-us"
-   },
-   {
-    "title": "The gold buyers nobody talks about may be setting the price now",
-    "source": "www.bing.com",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b129db48deb4c5a9eb43e9cfeceb190&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fmoney%2fthe-gold-buyers-nobody-talks-about-may-be-setting-the-price-now%2far-AA2iN5GV&c=5552743259316110031&mkt=en-us"
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13871fc5e94ed4a32871c64b4371d7&url=https%3a%2f%2fwww.cnbc.com%2fselect%2fthe-price-of-gold-today-dec-4-2026%2f&c=8515873313937012285&mkt=en-us"
    },
    {
     "title": "Gold Falls 1.8% as Federal Reserve Rate Expectations Weigh on Prices Despite Weekly Gains",
     "source": "www.bing.com",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b129db48deb4c5a9eb43e9cfeceb190&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fcommodities%2farticles%2fgold-falls-1-8-federal-095007893.html&c=2425961481803744574&mkt=en-us"
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13871fc5e94ed4a32871c64b4371d7&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fcommodities%2farticles%2fgold-falls-1-8-federal-095007893.html&c=2425961481803744574&mkt=en-us"
+   },
+   {
+    "title": "Gold rate today: Check 24K, 22K gold prices in Mumbai, Delhi, Chennai, Kolkata, Bengaluru on December 5",
+    "source": "www.bing.com",
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13871fc5e94ed4a32871c64b4371d7&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fgold-rate-today-check-24k-22k-gold-prices-in-mumbai-delhi-chennai-kolkata-bengaluru-on-december-5%2far-AA2iTRoA&c=4227454287572961236&mkt=en-us"
+   },
+   {
+    "title": "Gold rate: A major setback for those chasing gold\u2014lessons from the last 50 years",
+    "source": "www.bing.com",
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13871fc5e94ed4a32871c64b4371d7&url=https%3a%2f%2fwww.msn.com%2fen-in%2fmoney%2fpersonal-finance%2fgold-rate-a-major-setback-for-those-chasing-gold-lessons-from-the-last-50-years%2far-AA2iTZcH&c=9951088850968873990&mkt=en-us"
+   },
+   {
+    "title": "Gold, Silver Rates Today (December 4) \u2013 Highlights: Bullion recovers after weak US jobs data; Gold futures surge past Rs 1.29 lakh, silver near Rs 1.60 lakh",
+    "source": "www.bing.com",
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13871fc5e94ed4a32871c64b4371d7&url=https%3a%2f%2fwww.moneycontrol.com%2fnews%2fbusiness%2fpersonal-finance%2fgold-rate-today-silver-rate-today-mcx-gold-price-mcx-silver-price-liveblog-14095614.html&c=244677898534005286&mkt=en-us"
    }
   ]
  },
  "news_status": [],
- "events": [
-  {
-   "when_utc": "2026-12-04T13:30:00+00:00",
-   "country": "USD",
-   "title": "Average Hourly Earnings m/m"
-  },
-  {
-   "when_utc": "2026-12-04T13:30:00+00:00",
-   "country": "USD",
-   "title": "Non-Farm Employment Change"
-  },
-  {
-   "when_utc": "2026-12-04T13:30:00+00:00",
-   "country": "USD",
-   "title": "Unemployment Rate"
-  }
- ],
+ "events": [],
  "spark": [
   [
    "2026-07-30",
@@ -518,7 +501,7 @@
   ],
   [
    "2026-12-04",
-   91.19
+   94.73
   ]
  ]
 }
