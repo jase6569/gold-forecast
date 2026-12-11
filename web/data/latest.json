@@ -1,49 +1,48 @@
 {
- "generated_utc": "2026-12-10T10:22+00:00",
- "price_date": "2026-12-10",
+ "generated_utc": "2026-12-11T11:33+00:00",
+ "price_date": "2026-12-11",
  "selftest": false,
  "call": "NO STRONG VIEW",
  "strength": "",
- "prob_up_tomorrow": 0.5703,
- "prob_up_5d": 0.564,
- "backtest_right_tomorrow": 0.5596330275229358,
- "backtest_right_5d": 0.5398065476190477,
+ "prob_up_tomorrow": 0.4845,
+ "prob_up_5d": 0.5239,
+ "backtest_right_tomorrow": null,
+ "backtest_right_5d": 0.5392070484581498,
  "price": {
-  "per_oz": 2907.67,
-  "per_gram": 93.48,
-  "change_pct": -0.45
+  "per_oz": 2894.04,
+  "per_gram": 93.05,
+  "change_pct": 0.83
  },
  "today": [
-  "Gold fell 0.2% in dollars and the pound strengthened 0.2%, so in pounds gold fell 0.4%."
+  "Gold rose 0.1% in dollars and the pound weakened 0.7%, so in pounds gold rose 0.8%."
  ],
  "reasons": [
-  "Close within day's range +0.18, pointing up",
-  "Today's move -0.4%, pointing up",
-  "Down days in a row: 2, pointing up",
-  "Big announcement due: USD Core CPI m/m. Expect a bigger swing either way"
+  "Close within day's range +0.92, pointing down",
+  "Today's move +0.8%, pointing down",
+  "Down days in a row: 0, pointing down"
  ],
  "levels": {
-  "high_20d": 97.01,
+  "high_20d": 95.87,
   "low_20d": 83.99,
-  "sma50": 95.95,
-  "sma200": 104.67,
+  "sma50": 95.74,
+  "sma200": 104.51,
   "high_52w": 130.32
  },
  "ranges": {
   "h1": {
-   "lo": 91.94,
-   "hi": 95.37
+   "lo": 91.48,
+   "hi": 94.93
   },
   "h5": {
-   "lo": 90.3,
-   "hi": 98.09
+   "lo": 89.86,
+   "hi": 97.65
   }
  },
  "ranges_hit": {
   "h1": 0.751994960100798,
   "h5": 0.7452711223203027
  },
- "atr_pct": 0.03287,
+ "atr_pct": 0.03312,
  "plan": {
   "window_days": 5,
   "rule": {
@@ -65,115 +64,85 @@
    "current_lo": 0.4811299021754596
   }
  },
- "rsi14": 50.6,
+ "rsi14": 49.5,
  "mastermelt": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "ok": true,
   "pct_of_spot": 96.2,
   "prices": {
-   "9ct": 33.72,
-   "14ct": 52.61,
-   "18ct": 67.45,
-   "22ct": 82.38,
-   "24ct": 89.93
+   "9ct": 33.57,
+   "14ct": 52.37,
+   "18ct": 67.15,
+   "22ct": 82.01,
+   "24ct": 89.53
   },
   "tomorrow": {
    "9ct": [
-    33.16,
-    34.4
+    33.01,
+    34.25
    ],
    "14ct": [
-    51.74,
-    53.67
+    51.49,
+    53.43
    ],
    "18ct": [
-    66.33,
-    68.81
+    66.02,
+    68.51
    ],
    "22ct": [
-    81.02,
-    84.04
+    80.63,
+    83.67
    ],
    "24ct": [
-    88.44,
-    91.75
+    88.03,
+    91.35
    ]
   }
  },
  "news": {
   "tone": "neutral",
-  "summary": "News is mixed with both downward pressure and some bullish forecasts. Immediate focus is on Fed decisions and currency moves affecting prices.",
+  "summary": "Headlines are mixed, with reports of both a sharp one-day crash and a recent rise. Dollar moves, a weaker pound and changing bets on Fed rate hikes are cited, so the near-term direction is unclear.",
   "drivers": [
-   "US Federal Reserve rate outlook",
-   "Dollar and pound moves",
-   "Overall market sentiment and year-to-date weakness"
+   "Dollar movement",
+   "Pound weakness",
+   "Fed rate\u2011hike bets"
   ],
   "headlines": [
    {
-    "title": "Gold Price Today on December 09, 2026",
+    "title": "Gold price today: Gold rises 1.74% on December 11, 2026",
     "source": "www.bing.com",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a7d767d9f4bdc8021c4adfa945521&url=https%3a%2f%2fwww.usatoday.com%2fstory%2fmoney%2finvesting%2f2026%2f12%2f09%2fgold-price-on-december-09-2026%2f93157125007%2f&c=12372789516098917626&mkt=en-us"
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bdf874c474a949c3d36651e2e17fb&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2finvestment%2fgold-price-today-gold-rises-1-74-on-december-11-2026%2far-AA2jlohX&c=16231369264599569437&mkt=en-us"
    },
    {
-    "title": "The price of gold today, Dec. 9, 2026 \u2014 and the best places to buy",
+    "title": "Gold rises on softer oil and yields, set for weekly loss on Fed rate-hike bets",
     "source": "www.bing.com",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a7d767d9f4bdc8021c4adfa945521&url=https%3a%2f%2fwww.cnbc.com%2fselect%2fthe-price-of-gold-today-dec-9-2026%2f&c=11528755600653548419&mkt=en-us"
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bdf874c474a949c3d36651e2e17fb&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2feconomy%2fgold-rises-on-softer-oil-and-yields-set-for-weekly-loss-on-fed-rate-hike-bets%2far-AA2jlg2W&c=7100452772168408604&mkt=en-us"
    },
    {
-    "title": "Gold rises as dollar pauses ahead of Fed rate decision",
+    "title": "Gold Price Today: Gold Falls 3.30% on December 10, 2026",
     "source": "www.bing.com",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a7d767d9f4bdc8021c4adfa945521&url=https%3a%2f%2fwww.msn.com%2fen-au%2fmoney%2feconomy%2fgold-rises-as-dollar-pauses-ahead-of-fed-rate-decision%2far-AA2jd1xM&c=13782480176450399833&mkt=en-us"
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bdf874c474a949c3d36651e2e17fb&url=https%3a%2f%2fwww.usatoday.com%2fstory%2fmoney%2finvesting%2f2026%2f12%2f10%2fgold-price-on-december-10-2026%2f93171842007%2f&c=143647008696526048&mkt=en-us"
    },
    {
-    "title": "Gold price today, Wednesday, December 9, 2026: Gold prices open lower ahead of widely expected Fed decision",
+    "title": "The price of gold today, Dec. 10, 2026 \u2014 and the best places to buy",
     "source": "www.bing.com",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a7d767d9f4bdc8021c4adfa945521&url=https%3a%2f%2ffinance.yahoo.com%2fpersonal-finance%2finvesting%2farticle%2fgold-price-today-wednesday-december-9-2026-gold-prices-open-lower-ahead-of-widely-expected-fed-decision-122106230.html&c=7567051822494064470&mkt=en-us"
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bdf874c474a949c3d36651e2e17fb&url=https%3a%2f%2fwww.cnbc.com%2fselect%2fthe-price-of-gold-today-dec-10-2026%2f&c=14118718236526190935&mkt=en-us"
    },
    {
-    "title": "Gold Could Gain Up to 20% Next Year, Industry Body Says",
+    "title": "Gold price to stay rangebound in 2027: report",
     "source": "www.bing.com",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a7d767d9f4bdc8021c4adfa945521&url=https%3a%2f%2fwww.wsj.com%2ffinance%2fcommodities-futures%2fgold-could-gain-up-to-20-next-year-industry-body-says-8590be4c&c=14224166064719961301&mkt=en-us"
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bdf874c474a949c3d36651e2e17fb&url=https%3a%2f%2fwww.mining.com%2fgold-price-to-stay-rangebound-in-2027-report%2f&c=11034793902708231426&mkt=en-us"
    },
    {
-    "title": "Today\u2019s Gold Rate in India December 10: Gold prices up in Delhi, Mumbai, Kolkata, Chennai, Bengaluru",
+    "title": "Gold Fields: The Acquisition Overhang Is Gone, But The Upside Remains Limited",
     "source": "www.bing.com",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a7d767d9f4bdc8021c4adfa945521&url=https%3a%2f%2fwww.thehindubusinessline.com%2fgold-rate-today%2fgold-price-today-in-delhi-mumbai-kolkata-chennai-bengaluru-hyderabad-pune-gold-rates-metro-cities-december-10-2026%2farticle71798941.ece&c=6945494216140774666&mkt=en-us"
+    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bdf874c474a949c3d36651e2e17fb&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4977023-gold-fields-the-acquisition-overhang-is-gone-but-the-upside-remains-limited&c=4514782292042960415&mkt=en-us"
    }
   ]
  },
  "news_status": [],
- "events": [
-  {
-   "when_utc": "2026-12-10T13:30:00+00:00",
-   "country": "USD",
-   "title": "Core CPI m/m"
-  },
-  {
-   "when_utc": "2026-12-10T13:30:00+00:00",
-   "country": "USD",
-   "title": "Core CPI y/y"
-  },
-  {
-   "when_utc": "2026-12-10T13:30:00+00:00",
-   "country": "USD",
-   "title": "CPI m/m"
-  },
-  {
-   "when_utc": "2026-12-10T13:30:00+00:00",
-   "country": "USD",
-   "title": "CPI y/y"
-  },
-  {
-   "when_utc": "2026-12-11T07:00:00+00:00",
-   "country": "GBP",
-   "title": "GDP m/m"
-  }
- ],
+ "events": [],
  "spark": [
-  [
-   "2026-08-05",
-   102.76
-  ],
   [
    "2026-08-06",
    102.74
@@ -528,7 +497,11 @@
   ],
   [
    "2026-12-10",
-   93.48
+   92.28
+  ],
+  [
+   "2026-12-11",
+   93.05
   ]
  ]
 }
