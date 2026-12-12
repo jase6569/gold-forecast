@@ -1,48 +1,48 @@
 {
- "generated_utc": "2026-12-11T11:33+00:00",
+ "generated_utc": "2026-12-12T11:50+00:00",
  "price_date": "2026-12-11",
  "selftest": false,
  "call": "NO STRONG VIEW",
  "strength": "",
  "prob_up_tomorrow": 0.4845,
- "prob_up_5d": 0.5239,
+ "prob_up_5d": 0.5319,
  "backtest_right_tomorrow": null,
  "backtest_right_5d": 0.5392070484581498,
  "price": {
-  "per_oz": 2894.04,
-  "per_gram": 93.05,
-  "change_pct": 0.83
+  "per_oz": 2900.36,
+  "per_gram": 93.25,
+  "change_pct": 1.04
  },
  "today": [
-  "Gold rose 0.1% in dollars and the pound weakened 0.7%, so in pounds gold rose 0.8%."
+  "Gold fell 0.1% in dollars and the pound weakened 1.1%, so in pounds gold rose 1.0%."
  ],
  "reasons": [
-  "Close within day's range +0.92, pointing down",
-  "Today's move +0.8%, pointing down",
+  "Today's move +1.0%, pointing down",
+  "Close within day's range +0.81, pointing down",
   "Down days in a row: 0, pointing down"
  ],
  "levels": {
   "high_20d": 95.87,
   "low_20d": 83.99,
-  "sma50": 95.74,
+  "sma50": 95.75,
   "sma200": 104.51,
   "high_52w": 130.32
  },
  "ranges": {
   "h1": {
-   "lo": 91.48,
-   "hi": 94.93
+   "lo": 91.68,
+   "hi": 95.15
   },
   "h5": {
-   "lo": 89.86,
-   "hi": 97.65
+   "lo": 90.05,
+   "hi": 97.88
   }
  },
  "ranges_hit": {
   "h1": 0.751994960100798,
   "h5": 0.7452711223203027
  },
- "atr_pct": 0.03312,
+ "atr_pct": 0.03315,
  "plan": {
   "window_days": 5,
   "rule": {
@@ -64,11 +64,11 @@
    "current_lo": 0.4811299021754596
   }
  },
- "rsi14": 49.5,
+ "rsi14": 50.1,
  "mastermelt": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "ok": true,
-  "pct_of_spot": 96.2,
+  "pct_of_spot": 96.0,
   "prices": {
    "9ct": 33.57,
    "14ct": 52.37,
@@ -78,69 +78,31 @@
   },
   "tomorrow": {
    "9ct": [
-    33.01,
+    33.0,
     34.25
    ],
    "14ct": [
     51.49,
-    53.43
+    53.44
    ],
    "18ct": [
     66.02,
-    68.51
+    68.52
    ],
    "22ct": [
     80.63,
-    83.67
+    83.68
    ],
    "24ct": [
-    88.03,
+    88.02,
     91.35
    ]
   }
  },
- "news": {
-  "tone": "neutral",
-  "summary": "Headlines are mixed, with reports of both a sharp one-day crash and a recent rise. Dollar moves, a weaker pound and changing bets on Fed rate hikes are cited, so the near-term direction is unclear.",
-  "drivers": [
-   "Dollar movement",
-   "Pound weakness",
-   "Fed rate\u2011hike bets"
-  ],
-  "headlines": [
-   {
-    "title": "Gold price today: Gold rises 1.74% on December 11, 2026",
-    "source": "www.bing.com",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bdf874c474a949c3d36651e2e17fb&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2finvestment%2fgold-price-today-gold-rises-1-74-on-december-11-2026%2far-AA2jlohX&c=16231369264599569437&mkt=en-us"
-   },
-   {
-    "title": "Gold rises on softer oil and yields, set for weekly loss on Fed rate-hike bets",
-    "source": "www.bing.com",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bdf874c474a949c3d36651e2e17fb&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2feconomy%2fgold-rises-on-softer-oil-and-yields-set-for-weekly-loss-on-fed-rate-hike-bets%2far-AA2jlg2W&c=7100452772168408604&mkt=en-us"
-   },
-   {
-    "title": "Gold Price Today: Gold Falls 3.30% on December 10, 2026",
-    "source": "www.bing.com",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bdf874c474a949c3d36651e2e17fb&url=https%3a%2f%2fwww.usatoday.com%2fstory%2fmoney%2finvesting%2f2026%2f12%2f10%2fgold-price-on-december-10-2026%2f93171842007%2f&c=143647008696526048&mkt=en-us"
-   },
-   {
-    "title": "The price of gold today, Dec. 10, 2026 \u2014 and the best places to buy",
-    "source": "www.bing.com",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bdf874c474a949c3d36651e2e17fb&url=https%3a%2f%2fwww.cnbc.com%2fselect%2fthe-price-of-gold-today-dec-10-2026%2f&c=14118718236526190935&mkt=en-us"
-   },
-   {
-    "title": "Gold price to stay rangebound in 2027: report",
-    "source": "www.bing.com",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bdf874c474a949c3d36651e2e17fb&url=https%3a%2f%2fwww.mining.com%2fgold-price-to-stay-rangebound-in-2027-report%2f&c=11034793902708231426&mkt=en-us"
-   },
-   {
-    "title": "Gold Fields: The Acquisition Overhang Is Gone, But The Upside Remains Limited",
-    "source": "www.bing.com",
-    "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bdf874c474a949c3d36651e2e17fb&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4977023-gold-fields-the-acquisition-overhang-is-gone-but-the-upside-remains-limited&c=4514782292042960415&mkt=en-us"
-   }
-  ]
- },
- "news_status": [],
+ "news": null,
+ "news_status": [
+  "OpenAI news read failed: 404 Client Error: Not Found for url: https://api.openai.com/v1/chat/completions {\n    \"error\": {\n        \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n        \"type\": \"invalid_request_error\",\n        \"param\": null,\n        \"code\": \"model_not_found\"\n    }\n}\n"
+ ],
  "events": [],
  "spark": [
   [
@@ -501,7 +463,7 @@
   ],
   [
    "2026-12-11",
-   93.05
+   93.25
   ]
  ]
 }
