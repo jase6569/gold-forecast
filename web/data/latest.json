@@ -1,49 +1,49 @@
 {
- "generated_utc": "2026-12-15T16:00+00:00",
- "price_date": "2026-12-15",
+ "generated_utc": "2026-12-16T09:49+00:00",
+ "price_date": "2026-12-16",
  "selftest": false,
  "call": "NO STRONG VIEW",
  "strength": "",
- "prob_up_tomorrow": 0.4908,
- "prob_up_5d": 0.5415,
- "backtest_right_tomorrow": null,
- "backtest_right_5d": 0.5382585751978892,
+ "prob_up_tomorrow": 0.56,
+ "prob_up_5d": 0.5869,
+ "backtest_right_tomorrow": 0.5599022004889975,
+ "backtest_right_5d": 0.5399479747305834,
  "price": {
-  "per_oz": 2893.91,
-  "per_gram": 93.04,
-  "change_pct": 1.31
+  "per_oz": 2878.38,
+  "per_gram": 92.54,
+  "change_pct": -1.07
  },
  "today": [
-  "Gold rose 0.7% in dollars and the pound weakened 0.6%, so in pounds gold rose 1.3%."
+  "Gold fell 1.6% in dollars and the pound weakened 0.5%, so in pounds gold fell 1.1%."
  ],
  "reasons": [
-  "Today's move +1.3%, pointing down",
-  "Close within day's range +0.70, pointing down",
-  "Gold in dollars, today +0.7%, pointing up",
-  "Big announcement due: GBP CPI y/y. Expect a bigger swing either way"
+  "Today's move -1.1%, pointing up",
+  "Close within day's range +0.19, pointing up",
+  "Gold in dollars, today -1.6%, pointing down",
+  "Big announcement due: USD Core Retail Sales m/m. Expect a bigger swing either way"
  ],
  "levels": {
   "high_20d": 95.87,
   "low_20d": 83.99,
-  "sma50": 95.39,
-  "sma200": 104.17,
+  "sma50": 95.23,
+  "sma200": 104.02,
   "high_52w": 130.32
  },
  "ranges": {
   "h1": {
-   "lo": 91.5,
-   "hi": 94.9
+   "lo": 91.01,
+   "hi": 94.39
   },
   "h5": {
-   "lo": 89.91,
-   "hi": 97.57
+   "lo": 89.43,
+   "hi": 97.04
   }
  },
  "ranges_hit": {
   "h1": 0.7520453115166772,
   "h5": 0.7455385261389881
  },
- "atr_pct": 0.03056,
+ "atr_pct": 0.02901,
  "plan": {
   "window_days": 5,
   "rule": {
@@ -65,38 +65,38 @@
    "current_lo": 0.48118489138033077
   }
  },
- "rsi14": 49.7,
+ "rsi14": 48.2,
  "mastermelt": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "ok": true,
-  "pct_of_spot": 96.1,
+  "pct_of_spot": 96.4,
   "prices": {
-   "9ct": 33.52,
-   "14ct": 52.29,
-   "18ct": 67.04,
-   "22ct": 81.88,
-   "24ct": 89.39
+   "9ct": 33.45,
+   "14ct": 52.18,
+   "18ct": 66.9,
+   "22ct": 81.7,
+   "24ct": 89.2
   },
   "tomorrow": {
    "9ct": [
-    32.97,
-    34.19
+    32.9,
+    34.12
    ],
    "14ct": [
-    51.42,
-    53.33
+    51.32,
+    53.22
    ],
    "18ct": [
-    65.93,
-    68.38
+    65.79,
+    68.23
    ],
    "22ct": [
-    80.53,
-    83.52
+    80.35,
+    83.33
    ],
    "24ct": [
-    87.91,
-    91.18
+    87.73,
+    90.98
    ]
   }
  },
@@ -106,11 +106,6 @@
  ],
  "events": [
   {
-   "when_utc": "2026-12-16T07:00:00+00:00",
-   "country": "GBP",
-   "title": "CPI y/y"
-  },
-  {
    "when_utc": "2026-12-16T13:30:00+00:00",
    "country": "USD",
    "title": "Core Retail Sales m/m"
@@ -119,13 +114,24 @@
    "when_utc": "2026-12-16T13:30:00+00:00",
    "country": "USD",
    "title": "Retail Sales m/m"
+  },
+  {
+   "when_utc": "2026-12-17T12:00:00+00:00",
+   "country": "GBP",
+   "title": "Monetary Policy Summary"
+  },
+  {
+   "when_utc": "2026-12-17T12:00:00+00:00",
+   "country": "GBP",
+   "title": "MPC Official Bank Rate Votes"
+  },
+  {
+   "when_utc": "2026-12-17T12:00:00+00:00",
+   "country": "GBP",
+   "title": "Official Bank Rate"
   }
  ],
  "spark": [
-  [
-   "2026-08-10",
-   105.17
-  ],
   [
    "2026-08-11",
    105.69
@@ -480,7 +486,11 @@
   ],
   [
    "2026-12-15",
-   93.04
+   93.54
+  ],
+  [
+   "2026-12-16",
+   92.54
   ]
  ]
 }
