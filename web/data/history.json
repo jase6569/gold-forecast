@@ -182,6 +182,17 @@
   "strength": "",
   "close": 2878.38,
   "p1": 0.56,
-  "p5": 0.5869
+  "p5": 0.5869,
+  "next_ret": 0.021165,
+  "next_close": 2894.44,
+  "scored": true
+ },
+ {
+  "date": "2026-12-17",
+  "call": "LOCK IN",
+  "strength": "Strong",
+  "close": 2894.44,
+  "p1": 0.4671,
+  "p5": 0.5214
  }
 ]

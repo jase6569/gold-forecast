@@ -1,49 +1,49 @@
 {
- "generated_utc": "2026-12-16T09:49+00:00",
- "price_date": "2026-12-16",
+ "generated_utc": "2026-12-17T02:20+00:00",
+ "price_date": "2026-12-17",
  "selftest": false,
- "call": "NO STRONG VIEW",
- "strength": "",
- "prob_up_tomorrow": 0.56,
- "prob_up_5d": 0.5869,
- "backtest_right_tomorrow": 0.5599022004889975,
- "backtest_right_5d": 0.5399479747305834,
+ "call": "LOCK IN",
+ "strength": "Strong",
+ "prob_up_tomorrow": 0.4671,
+ "prob_up_5d": 0.5214,
+ "backtest_right_tomorrow": 0.5246913580246914,
+ "backtest_right_5d": 0.5382585751978892,
  "price": {
-  "per_oz": 2878.38,
-  "per_gram": 92.54,
-  "change_pct": -1.07
+  "per_oz": 2894.44,
+  "per_gram": 93.06,
+  "change_pct": 2.12
  },
  "today": [
-  "Gold fell 1.6% in dollars and the pound weakened 0.5%, so in pounds gold fell 1.1%."
+  "Gold rose 1.6% in dollars and the pound weakened 0.5%, so in pounds gold rose 2.1%."
  ],
  "reasons": [
-  "Today's move -1.1%, pointing up",
-  "Close within day's range +0.19, pointing up",
-  "Gold in dollars, today -1.6%, pointing down",
-  "Big announcement due: USD Core Retail Sales m/m. Expect a bigger swing either way"
+  "Today's move +2.1%, pointing down",
+  "Close within day's range +0.90, pointing down",
+  "Gold in dollars, today +1.6%, pointing up",
+  "Big announcement due: GBP Monetary Policy Summary. Expect a bigger swing either way"
  ],
  "levels": {
   "high_20d": 95.87,
   "low_20d": 83.99,
-  "sma50": 95.23,
-  "sma200": 104.02,
+  "sma50": 95.04,
+  "sma200": 103.86,
   "high_52w": 130.32
  },
  "ranges": {
   "h1": {
-   "lo": 91.01,
-   "hi": 94.39
+   "lo": 91.41,
+   "hi": 95.06
   },
   "h5": {
-   "lo": 89.43,
-   "hi": 97.04
+   "lo": 89.71,
+   "hi": 97.91
   }
  },
  "ranges_hit": {
   "h1": 0.7520453115166772,
   "h5": 0.7455385261389881
  },
- "atr_pct": 0.02901,
+ "atr_pct": 0.02843,
  "plan": {
   "window_days": 5,
   "rule": {
@@ -65,38 +65,38 @@
    "current_lo": 0.48118489138033077
   }
  },
- "rsi14": 48.2,
+ "rsi14": 50.1,
  "mastermelt": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "ok": true,
-  "pct_of_spot": 96.4,
+  "pct_of_spot": 95.2,
   "prices": {
-   "9ct": 33.45,
-   "14ct": 52.18,
-   "18ct": 66.9,
-   "22ct": 81.7,
-   "24ct": 89.2
+   "9ct": 33.22,
+   "14ct": 51.83,
+   "18ct": 66.45,
+   "22ct": 81.17,
+   "24ct": 88.61
   },
   "tomorrow": {
    "9ct": [
-    32.9,
-    34.12
+    32.63,
+    33.93
    ],
    "14ct": [
-    51.32,
-    53.22
+    50.91,
+    52.95
    ],
    "18ct": [
-    65.79,
-    68.23
+    65.27,
+    67.88
    ],
    "22ct": [
-    80.35,
-    83.33
+    79.73,
+    82.92
    ],
    "24ct": [
-    87.73,
-    90.98
+    87.04,
+    90.52
    ]
   }
  },
@@ -105,16 +105,6 @@
   "OpenAI news read failed: 404 Client Error: Not Found for url: https://api.openai.com/v1/chat/completions {\n    \"error\": {\n        \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n        \"type\": \"invalid_request_error\",\n        \"param\": null,\n        \"code\": \"model_not_found\"\n    }\n}\n"
  ],
  "events": [
-  {
-   "when_utc": "2026-12-16T13:30:00+00:00",
-   "country": "USD",
-   "title": "Core Retail Sales m/m"
-  },
-  {
-   "when_utc": "2026-12-16T13:30:00+00:00",
-   "country": "USD",
-   "title": "Retail Sales m/m"
-  },
   {
    "when_utc": "2026-12-17T12:00:00+00:00",
    "country": "GBP",
@@ -132,10 +122,6 @@
   }
  ],
  "spark": [
-  [
-   "2026-08-11",
-   105.69
-  ],
   [
    "2026-08-12",
    106.41
@@ -490,7 +476,11 @@
   ],
   [
    "2026-12-16",
-   92.54
+   91.11
+  ],
+  [
+   "2026-12-17",
+   93.06
   ]
  ]
 }
