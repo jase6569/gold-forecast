@@ -1,49 +1,48 @@
 {
- "generated_utc": "2026-12-17T02:20+00:00",
- "price_date": "2026-12-17",
+ "generated_utc": "2026-12-18T01:28+00:00",
+ "price_date": "2026-12-18",
  "selftest": false,
  "call": "LOCK IN",
  "strength": "Strong",
- "prob_up_tomorrow": 0.4671,
- "prob_up_5d": 0.5214,
+ "prob_up_tomorrow": 0.4795,
+ "prob_up_5d": 0.5242,
  "backtest_right_tomorrow": 0.5246913580246914,
  "backtest_right_5d": 0.5382585751978892,
  "price": {
-  "per_oz": 2894.44,
-  "per_gram": 93.06,
-  "change_pct": 2.12
+  "per_oz": 2904.44,
+  "per_gram": 93.38,
+  "change_pct": 2.46
  },
  "today": [
-  "Gold rose 1.6% in dollars and the pound weakened 0.5%, so in pounds gold rose 2.1%."
+  "Gold rose 2.1% in dollars and the pound weakened 0.3%, so in pounds gold rose 2.5%."
  ],
  "reasons": [
-  "Today's move +2.1%, pointing down",
-  "Close within day's range +0.90, pointing down",
-  "Gold in dollars, today +1.6%, pointing up",
-  "Big announcement due: GBP Monetary Policy Summary. Expect a bigger swing either way"
+  "Today's move +2.5%, pointing down",
+  "Gold in dollars, today +2.1%, pointing up",
+  "Close within day's range +0.66, pointing down"
  ],
  "levels": {
   "high_20d": 95.87,
   "low_20d": 83.99,
-  "sma50": 95.04,
+  "sma50": 95.05,
   "sma200": 103.86,
   "high_52w": 130.32
  },
  "ranges": {
   "h1": {
-   "lo": 91.41,
-   "hi": 95.06
+   "lo": 91.7,
+   "hi": 95.42
   },
   "h5": {
-   "lo": 89.71,
-   "hi": 97.91
+   "lo": 89.97,
+   "hi": 98.32
   }
  },
  "ranges_hit": {
   "h1": 0.7520453115166772,
   "h5": 0.7455385261389881
  },
- "atr_pct": 0.02843,
+ "atr_pct": 0.02864,
  "plan": {
   "window_days": 5,
   "rule": {
@@ -65,38 +64,38 @@
    "current_lo": 0.48118489138033077
   }
  },
- "rsi14": 50.1,
+ "rsi14": 50.9,
  "mastermelt": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "ok": true,
-  "pct_of_spot": 95.2,
+  "pct_of_spot": 96.0,
   "prices": {
-   "9ct": 33.22,
-   "14ct": 51.83,
-   "18ct": 66.45,
-   "22ct": 81.17,
-   "24ct": 88.61
+   "9ct": 33.61,
+   "14ct": 52.43,
+   "18ct": 67.22,
+   "22ct": 82.1,
+   "24ct": 89.63
   },
   "tomorrow": {
    "9ct": [
-    32.63,
-    33.93
+    33.01,
+    34.34
    ],
    "14ct": [
-    50.91,
-    52.95
+    51.49,
+    53.57
    ],
    "18ct": [
-    65.27,
-    67.88
+    66.01,
+    68.69
    ],
    "22ct": [
-    79.73,
-    82.92
+    80.62,
+    83.89
    ],
    "24ct": [
-    87.04,
-    90.52
+    88.02,
+    91.59
    ]
   }
  },
@@ -104,23 +103,7 @@
  "news_status": [
   "OpenAI news read failed: 404 Client Error: Not Found for url: https://api.openai.com/v1/chat/completions {\n    \"error\": {\n        \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n        \"type\": \"invalid_request_error\",\n        \"param\": null,\n        \"code\": \"model_not_found\"\n    }\n}\n"
  ],
- "events": [
-  {
-   "when_utc": "2026-12-17T12:00:00+00:00",
-   "country": "GBP",
-   "title": "Monetary Policy Summary"
-  },
-  {
-   "when_utc": "2026-12-17T12:00:00+00:00",
-   "country": "GBP",
-   "title": "MPC Official Bank Rate Votes"
-  },
-  {
-   "when_utc": "2026-12-17T12:00:00+00:00",
-   "country": "GBP",
-   "title": "Official Bank Rate"
-  }
- ],
+ "events": [],
  "spark": [
   [
    "2026-08-12",
@@ -479,8 +462,8 @@
    91.11
   ],
   [
-   "2026-12-17",
-   93.06
+   "2026-12-18",
+   93.38
   ]
  ]
 }
