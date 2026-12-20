@@ -1,46 +1,46 @@
 {
- "generated": "2026-12-14",
+ "generated": "2026-12-20",
  "from": "2004-09-21",
- "to": "2026-12-14",
+ "to": "2026-12-18",
  "h1": {
-  "accuracy": 0.5312361541869739,
-  "always_up": 0.5228178998670802,
-  "auc": 0.5358111829784555,
-  "days": 4514,
+  "accuracy": 0.5316511730854361,
+  "always_up": 0.5227976980965029,
+  "auc": 0.5365170392689445,
+  "days": 4518,
   "bands": [
    {
     "band": "Strong down",
     "lo": 0.0,
     "hi": 0.45,
-    "days": 107,
-    "share": 0.023704031900753212,
-    "right": 0.5327102803738317,
-    "avg_next_day_pct": -0.06980156216267336
+    "days": 108,
+    "share": 0.02390438247011952,
+    "right": 0.5370370370370371,
+    "avg_next_day_pct": -0.08562770313238377
    },
    {
     "band": "Lean down",
     "lo": 0.45,
     "hi": 0.48,
-    "days": 324,
-    "share": 0.0717766947275144,
-    "right": 0.5246913580246914,
-    "avg_next_day_pct": -0.10130359246391088
+    "days": 325,
+    "share": 0.0719344842850819,
+    "right": 0.5261538461538462,
+    "avg_next_day_pct": -0.10908634610162307
    },
    {
     "band": "No clear call",
     "lo": 0.48,
     "hi": 0.52,
     "days": 1375,
-    "share": 0.3046078865750997,
+    "share": 0.30433820274457724,
     "right": null,
-    "avg_next_day_pct": -0.03500806693199985
+    "avg_next_day_pct": -0.03588776607777471
    },
    {
     "band": "Lean up",
     "lo": 0.52,
     "hi": 0.55,
     "days": 1072,
-    "share": 0.23748338502436864,
+    "share": 0.23727312970340858,
     "right": 0.5205223880597015,
     "avg_next_day_pct": 0.04175760163075991
    },
@@ -48,25 +48,25 @@
     "band": "Strong up",
     "lo": 0.55,
     "hi": 1.01,
-    "days": 1636,
-    "share": 0.3624280017722641,
-    "right": 0.5599022004889975,
-    "avg_next_day_pct": 0.12229076181569866
+    "days": 1638,
+    "share": 0.36254980079681276,
+    "right": 0.5604395604395604,
+    "avg_next_day_pct": 0.12523295789424474
    }
   ]
  },
  "h5": {
-  "accuracy": 0.5356984478935698,
-  "always_up": 0.5379157427937916,
-  "auc": 0.49398055771369975,
-  "days": 4510,
+  "accuracy": 0.5354452813469207,
+  "always_up": 0.5376606114311032,
+  "auc": 0.4940533832272259,
+  "days": 4514,
   "bands": [
    {
     "band": "Strong down",
     "lo": 0.0,
     "hi": 0.45,
     "days": 34,
-    "share": 0.00753880266075388,
+    "share": 0.007532122286220647,
     "right": 0.47058823529411764,
     "avg_next_day_pct": 0.15789371229162447
    },
@@ -75,7 +75,7 @@
     "lo": 0.45,
     "hi": 0.48,
     "days": 102,
-    "share": 0.02261640798226164,
+    "share": 0.02259636685866194,
     "right": 0.4215686274509804,
     "avg_next_day_pct": 0.1250518670083494
    },
@@ -84,7 +84,7 @@
     "lo": 0.48,
     "hi": 0.52,
     "days": 546,
-    "share": 0.12106430155210643,
+    "share": 0.12095702259636686,
     "right": null,
     "avg_next_day_pct": 0.08434419826178959
    },
@@ -93,7 +93,7 @@
     "lo": 0.52,
     "hi": 0.55,
     "days": 1137,
-    "share": 0.25210643015521067,
+    "share": 0.25188303057155514,
     "right": 0.5382585751978892,
     "avg_next_day_pct": 0.21564243156295057
    },
@@ -101,82 +101,125 @@
     "band": "Strong up",
     "lo": 0.55,
     "hi": 1.01,
-    "days": 2691,
-    "share": 0.5966740576496674,
-    "right": 0.5399479747305834,
-    "avg_next_day_pct": 0.18507234503821324
+    "days": 2695,
+    "share": 0.5970314576871953,
+    "right": 0.5395176252319109,
+    "avg_next_day_pct": 0.18347434793492767
    }
   ]
  },
  "strategy": {
   "3": {
    "window_days": 3,
-   "tested_from": "2017-12-20",
-   "tested_to": "2026-12-09",
+   "tested_from": "2017-12-22",
+   "tested_to": "2026-12-15",
    "rule": {
     "lock_if_up_chance_below": 0.48,
     "take_profit_ranges": 0.5,
     "protect_ranges": 3.0
    },
    "rule_unseen": {
-    "mean_bp": 15.998903462128323,
-    "per_10k": 16.011708535721425,
-    "worst_5pct_bp": -245.75500769732795,
-    "avg_days_waited": 2.046985815602837,
-    "batches": 2256,
-    "beats_sell_now": 0.5323581560283688
+    "mean_bp": 16.026304875291693,
+    "per_10k": 16.039153860831767,
+    "worst_5pct_bp": -245.39695319040626,
+    "avg_days_waited": 2.0465013286093887,
+    "batches": 2258,
+    "beats_sell_now": 0.5323294951284322
    },
    "model_only_rule": {
     "lock_if_up_chance_below": 0.48,
-    "mean_bp": 15.729923280180403,
-    "per_10k": 15.742301293824035,
-    "worst_5pct_bp": -251.21903051449812,
-    "avg_days_waited": 2.3532801418439715,
-    "batches": 2256,
-    "beats_sell_now": 0.4995567375886525
+    "mean_bp": 15.68404041039582,
+    "per_10k": 15.696346299269859,
+    "worst_5pct_bp": -251.1611748464108,
+    "avg_days_waited": 2.3511957484499555,
+    "batches": 2258,
+    "beats_sell_now": 0.4995571302037201
    },
    "sell_now_unseen": {
     "mean_bp": 0.0,
     "per_10k": 0.0,
     "worst_5pct_bp": 0.0,
     "avg_days_waited": 0.0,
-    "batches": 2256
+    "batches": 2258
    },
    "sell_at_end_unseen": {
-    "mean_bp": 14.797255109945612,
-    "per_10k": 14.808208449863525,
-    "worst_5pct_bp": -289.69522969756684,
+    "mean_bp": 14.609511261762467,
+    "per_10k": 14.620188351663899,
+    "worst_5pct_bp": -289.6345808416623,
     "avg_days_waited": 3.0,
-    "batches": 2256,
-    "beats_sell_now": 0.5438829787234043
+    "batches": 2258,
+    "beats_sell_now": 0.5434012400354296
    },
-   "rule_vs_end_tstat": 0.4511006446631041
+   "rule_vs_end_tstat": 0.05732430336607278
   },
   "5": {
    "window_days": 5,
-   "tested_from": "2017-12-19",
-   "tested_to": "2026-12-07",
+   "tested_from": "2017-12-21",
+   "tested_to": "2026-12-11",
    "rule": {
     "lock_if_up_chance_below": 0.48,
     "take_profit_ranges": 1.5,
     "protect_ranges": 3.0
    },
    "rule_unseen": {
-    "mean_bp": 23.081640275230708,
-    "per_10k": 23.108298887992706,
-    "worst_5pct_bp": -311.7165365948267,
-    "avg_days_waited": 3.388026607538803,
-    "batches": 2255,
-    "beats_sell_now": 0.5365853658536586
+    "mean_bp": 22.896796802898475,
+    "per_10k": 22.923029986130494,
+    "worst_5pct_bp": -311.18731615382774,
+    "avg_days_waited": 3.3881258307487814,
+    "batches": 2257,
+    "beats_sell_now": 0.5361098803721754
    },
    "model_only_rule": {
     "lock_if_up_chance_below": 0.48,
-    "mean_bp": 23.980043287780326,
-    "per_10k": 24.008818407941224,
-    "worst_5pct_bp": -309.4271529184276,
-    "avg_days_waited": 3.543680709534368,
+    "mean_bp": 23.75875966037486,
+    "per_10k": 23.787005958875174,
+    "worst_5pct_bp": -309.3269068679416,
+    "avg_days_waited": 3.5423128046078864,
+    "batches": 2257,
+    "beats_sell_now": 0.5294638901196278
+   },
+   "sell_now_unseen": {
+    "mean_bp": 0.0,
+    "per_10k": 0.0,
+    "worst_5pct_bp": 0.0,
+    "avg_days_waited": 0.0,
+    "batches": 2257
+   },
+   "sell_at_end_unseen": {
+    "mean_bp": 24.391410703356858,
+    "per_10k": 24.42118194966314,
+    "worst_5pct_bp": -355.07682993742213,
+    "avg_days_waited": 5.0,
+    "batches": 2257,
+    "beats_sell_now": 0.5440850686752327
+   },
+   "rule_vs_end_tstat": 0.47636485888584174
+  },
+  "10": {
+   "window_days": 10,
+   "tested_from": "2017-12-18",
+   "tested_to": "2026-12-04",
+   "rule": {
+    "lock_if_up_chance_below": null,
+    "take_profit_ranges": null,
+    "protect_ranges": 3.0
+   },
+   "rule_unseen": {
+    "mean_bp": 40.96170760154872,
+    "per_10k": 41.045715340213285,
+    "worst_5pct_bp": -477.70657942215547,
+    "avg_days_waited": 9.6980044345898,
     "batches": 2255,
-    "beats_sell_now": 0.5299334811529933
+    "beats_sell_now": 0.555210643015521
+   },
+   "model_only_rule": {
+    "lock_if_up_chance_below": 0.48,
+    "mean_bp": 38.80238140511913,
+    "per_10k": 38.87776010949473,
+    "worst_5pct_bp": -351.71791724735004,
+    "avg_days_waited": 5.621286031042128,
+    "batches": 2255,
+    "beats_sell_now": 0.5742793791574279
    },
    "sell_now_unseen": {
     "mean_bp": 0.0,
@@ -186,81 +229,38 @@
     "batches": 2255
    },
    "sell_at_end_unseen": {
-    "mean_bp": 24.756132347458728,
-    "per_10k": 24.786800954545996,
-    "worst_5pct_bp": -355.1948750441854,
-    "avg_days_waited": 5.0,
-    "batches": 2255,
-    "beats_sell_now": 0.5450110864745011
-   },
-   "rule_vs_end_tstat": -0.4415057141949709
-  },
-  "10": {
-   "window_days": 10,
-   "tested_from": "2017-12-14",
-   "tested_to": "2026-11-30",
-   "rule": {
-    "lock_if_up_chance_below": null,
-    "take_profit_ranges": null,
-    "protect_ranges": 3.0
-   },
-   "rule_unseen": {
-    "mean_bp": 41.21344354172136,
-    "per_10k": 41.298487730141446,
-    "worst_5pct_bp": -477.8192454560731,
-    "avg_days_waited": 9.697736351531292,
-    "batches": 2253,
-    "beats_sell_now": 0.5552596537949401
-   },
-   "model_only_rule": {
-    "lock_if_up_chance_below": 0.48,
-    "mean_bp": 38.89156883182421,
-    "per_10k": 38.96729467620652,
-    "worst_5pct_bp": -351.744953679234,
-    "avg_days_waited": 5.627163781624501,
-    "batches": 2253,
-    "beats_sell_now": 0.5752330226364847
-   },
-   "sell_now_unseen": {
-    "mean_bp": 0.0,
-    "per_10k": 0.0,
-    "worst_5pct_bp": 0.0,
-    "avg_days_waited": 0.0,
-    "batches": 2253
-   },
-   "sell_at_end_unseen": {
-    "mean_bp": 49.32124207596884,
-    "per_10k": 49.44307153228466,
-    "worst_5pct_bp": -434.9152823171365,
+    "mean_bp": 49.062315183659386,
+    "per_10k": 49.18286779459269,
+    "worst_5pct_bp": -434.87461786573283,
     "avg_days_waited": 10.0,
-    "batches": 2253,
-    "beats_sell_now": 0.5610297381269419
+    "batches": 2255,
+    "beats_sell_now": 0.5609756097560976
    },
-   "rule_vs_end_tstat": -1.2735357555883802
+   "rule_vs_end_tstat": -1.45420441891792
   }
  },
  "firm": {
   "top_share": 0.1,
-  "firm_up_days": 205,
-  "firm_up_right": 0.5756097560975609,
-  "firm_down_days": 494,
-  "firm_down_right": 0.5303643724696356,
-  "all_days_up_rate": 0.5228178998670802,
-  "current_hi": 0.5976596230346939,
-  "current_lo": 0.48118489138033077
+  "firm_up_days": 206,
+  "firm_up_right": 0.5776699029126213,
+  "firm_down_days": 496,
+  "firm_down_right": 0.532258064516129,
+  "all_days_up_rate": 0.5227976980965029,
+  "current_hi": 0.59769704324008,
+  "current_lo": 0.4810102911865065
  },
  "ranges": {
   "h1": {
    "target": 0.75,
-   "hit": 0.7520453115166772,
-   "days": 4767,
-   "avg_width_pct": 2.543102982057838
+   "hit": 0.7518339970656047,
+   "days": 4771,
+   "avg_width_pct": 2.5442008356042214
   },
   "h5": {
    "target": 0.75,
-   "hit": 0.7455385261389881,
-   "days": 4763,
-   "avg_width_pct": 5.451318777781213
+   "hit": 0.7457520453115167,
+   "days": 4767,
+   "avg_width_pct": 5.453960951224753
   }
  },
  "rules_passing": [
