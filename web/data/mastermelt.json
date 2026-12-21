@@ -1,14 +1,14 @@
 {
  "source": "https://www.mastermeltgroup.com/scrap-prices/",
- "date": "2026-12-19",
- "checked": "2026-12-19T15:02:08Z",
- "pure_g": 88.6,
+ "date": "2026-12-21",
+ "checked": "2026-12-21T19:08:47Z",
+ "pure_g": 88.1,
  "prices": {
-  "9ct": 33.22,
-  "14ct": 51.83,
-  "18ct": 66.45,
-  "22ct": 81.15,
-  "24ct": 88.6
+  "9ct": 33.03,
+  "14ct": 51.54,
+  "18ct": 66.06,
+  "22ct": 80.7,
+  "24ct": 88.1
  },
  "ok": true
 }
