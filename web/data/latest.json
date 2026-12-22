@@ -1,48 +1,49 @@
 {
- "generated_utc": "2026-12-19T01:14+00:00",
- "price_date": "2026-12-18",
+ "generated_utc": "2026-12-22T03:18+00:00",
+ "price_date": "2026-12-22",
  "selftest": false,
  "call": "NO STRONG VIEW",
  "strength": "",
- "prob_up_tomorrow": 0.5651,
- "prob_up_5d": 0.5785,
- "backtest_right_tomorrow": 0.5599022004889975,
- "backtest_right_5d": 0.5399479747305834,
+ "prob_up_tomorrow": 0.5389,
+ "prob_up_5d": 0.5586,
+ "backtest_right_tomorrow": 0.5205223880597015,
+ "backtest_right_5d": 0.5395176252319109,
  "price": {
-  "per_oz": 2872.9,
-  "per_gram": 92.37,
-  "change_pct": -1.86
+  "per_oz": 2846.18,
+  "per_gram": 91.51,
+  "change_pct": 0.07
  },
  "today": [
-  "Gold fell 1.6% in dollars and the pound strengthened 0.2%, so in pounds gold fell 1.9%."
+  "Gold fell 0.1% in dollars and the pound weakened 0.2%, so in pounds gold rose 0.1%."
  ],
  "reasons": [
-  "Today's move -1.9%, pointing up",
-  "Gold in dollars, today -1.6%, pointing down",
-  "Close within day's range +0.35, pointing up"
+  "Close within day's range +0.38, pointing up",
+  "Down days in a row: 0, pointing down",
+  "2-day move -1.0%, pointing up",
+  "Big announcement due: USD Core PCE Price Index m/m. Expect a bigger swing either way"
  ],
  "levels": {
   "high_20d": 95.87,
   "low_20d": 83.99,
-  "sma50": 94.89,
-  "sma200": 103.72,
+  "sma50": 94.46,
+  "sma200": 103.4,
   "high_52w": 130.32
  },
  "ranges": {
   "h1": {
-   "lo": 90.65,
-   "hi": 94.46
+   "lo": 89.89,
+   "hi": 93.47
   },
   "h5": {
-   "lo": 88.87,
-   "hi": 97.44
+   "lo": 88.22,
+   "hi": 96.26
   }
  },
  "ranges_hit": {
-  "h1": 0.7520453115166772,
-  "h5": 0.7455385261389881
+  "h1": 0.7518339970656047,
+  "h5": 0.7457520453115167
  },
- "atr_pct": 0.02957,
+ "atr_pct": 0.028,
  "plan": {
   "window_days": 5,
   "rule": {
@@ -50,52 +51,52 @@
    "take_profit_ranges": 1.5,
    "protect_ranges": 3.0
   },
-  "rule_per_10k": 23.108298887992706,
-  "wait_per_10k": 24.786800954545996,
-  "beats_sell_now": 0.5365853658536586,
+  "rule_per_10k": 22.923029986130494,
+  "wait_per_10k": 24.42118194966314,
+  "beats_sell_now": 0.5361098803721754,
   "firm": {
    "top_share": 0.1,
-   "firm_up_days": 205,
-   "firm_up_right": 0.5756097560975609,
-   "firm_down_days": 494,
-   "firm_down_right": 0.5303643724696356,
-   "all_days_up_rate": 0.5228178998670802,
-   "current_hi": 0.5976596230346939,
-   "current_lo": 0.48118489138033077
+   "firm_up_days": 206,
+   "firm_up_right": 0.5776699029126213,
+   "firm_down_days": 496,
+   "firm_down_right": 0.532258064516129,
+   "all_days_up_rate": 0.5227976980965029,
+   "current_hi": 0.59769704324008,
+   "current_lo": 0.4810102911865065
   }
  },
- "rsi14": 48.3,
+ "rsi14": 46.2,
  "mastermelt": {
-  "date": "2026-12-19",
+  "date": "2026-12-22",
   "ok": true,
-  "pct_of_spot": 95.9,
+  "pct_of_spot": 96.3,
   "prices": {
-   "9ct": 33.22,
-   "14ct": 51.83,
-   "18ct": 66.45,
-   "22ct": 81.15,
-   "24ct": 88.6
+   "9ct": 33.03,
+   "14ct": 51.54,
+   "18ct": 66.06,
+   "22ct": 80.7,
+   "24ct": 88.1
   },
   "tomorrow": {
    "9ct": [
-    32.6,
-    33.97
+    32.45,
+    33.74
    ],
    "14ct": [
-    50.87,
-    53.0
+    50.63,
+    52.64
    ],
    "18ct": [
-    65.21,
-    67.95
+    64.89,
+    67.48
    ],
    "22ct": [
-    79.64,
-    82.99
+    79.28,
+    82.43
    ],
    "24ct": [
-    86.95,
-    90.6
+    86.55,
+    89.99
    ]
   }
  },
@@ -103,16 +104,19 @@
  "news_status": [
   "OpenAI news read failed: 404 Client Error: Not Found for url: https://api.openai.com/v1/chat/completions {\n    \"error\": {\n        \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n        \"type\": \"invalid_request_error\",\n        \"param\": null,\n        \"code\": \"model_not_found\"\n    }\n}\n"
  ],
- "events": [],
+ "events": [
+  {
+   "when_utc": "2026-12-23T13:30:00+00:00",
+   "country": "USD",
+   "title": "Core PCE Price Index m/m"
+  },
+  {
+   "when_utc": "2026-12-23T13:30:00+00:00",
+   "country": "USD",
+   "title": "Final GDP q/q"
+  }
+ ],
  "spark": [
-  [
-   "2026-08-13",
-   105.35
-  ],
-  [
-   "2026-08-14",
-   105.75
-  ],
   [
    "2026-08-17",
    106.15
@@ -463,7 +467,15 @@
   ],
   [
    "2026-12-18",
-   92.37
+   92.44
+  ],
+  [
+   "2026-12-21",
+   91.44
+  ],
+  [
+   "2026-12-22",
+   91.51
   ]
  ]
 }
