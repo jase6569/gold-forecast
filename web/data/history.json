@@ -216,6 +216,17 @@
   "strength": "",
   "close": 2846.18,
   "p1": 0.5389,
-  "p5": 0.5586
+  "p5": 0.5586,
+  "next_ret": 0.000911,
+  "next_close": 2825.61,
+  "scored": true
+ },
+ {
+  "date": "2026-12-23",
+  "call": "NO STRONG VIEW",
+  "strength": "",
+  "close": 2825.61,
+  "p1": 0.5476,
+  "p5": 0.5536
  }
 ]
