@@ -1,49 +1,48 @@
 {
- "generated_utc": "2026-12-23T02:15+00:00",
- "price_date": "2026-12-23",
+ "generated_utc": "2026-12-24T02:32+00:00",
+ "price_date": "2026-12-24",
  "selftest": false,
  "call": "NO STRONG VIEW",
  "strength": "",
- "prob_up_tomorrow": 0.5476,
- "prob_up_5d": 0.5536,
- "backtest_right_tomorrow": 0.5205223880597015,
- "backtest_right_5d": 0.5395176252319109,
+ "prob_up_tomorrow": 0.49,
+ "prob_up_5d": 0.5282,
+ "backtest_right_tomorrow": null,
+ "backtest_right_5d": 0.5382585751978892,
  "price": {
-  "per_oz": 2825.61,
-  "per_gram": 90.85,
-  "change_pct": 0.09
+  "per_oz": 2849.26,
+  "per_gram": 91.61,
+  "change_pct": 0.77
  },
  "today": [
-  "Gold rose 0.2% in dollars and the pound strengthened 0.1%, so in pounds gold rose 0.1%."
+  "Gold rose 0.6% in dollars and the pound weakened 0.2%, so in pounds gold rose 0.8%."
  ],
  "reasons": [
-  "Close within day's range +0.30, pointing up",
-  "Down days in a row: 0, pointing down",
-  "Gap to 5-day average -1.2%, pointing up",
-  "Big announcement due: USD Core PCE Price Index m/m. Expect a bigger swing either way"
+  "Close within day's range +0.79, pointing down",
+  "Today's move +0.8%, pointing down",
+  "Gold in dollars, today +0.6%, pointing up"
  ],
  "levels": {
   "high_20d": 95.87,
-  "low_20d": 83.99,
-  "sma50": 94.24,
-  "sma200": 103.22,
+  "low_20d": 87.07,
+  "sma50": 94.07,
+  "sma200": 103.06,
   "high_52w": 130.32
  },
  "ranges": {
   "h1": {
-   "lo": 89.28,
-   "hi": 92.74
+   "lo": 90.07,
+   "hi": 93.46
   },
   "h5": {
-   "lo": 87.67,
-   "hi": 95.44
+   "lo": 88.48,
+   "hi": 96.12
   }
  },
  "ranges_hit": {
   "h1": 0.7518339970656047,
   "h5": 0.7457520453115167
  },
- "atr_pct": 0.02654,
+ "atr_pct": 0.02457,
  "plan": {
   "window_days": 5,
   "rule": {
@@ -65,38 +64,38 @@
    "current_lo": 0.4810102911865065
   }
  },
- "rsi14": 44.7,
+ "rsi14": 47.1,
  "mastermelt": {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "ok": true,
-  "pct_of_spot": 96.3,
+  "pct_of_spot": 95.8,
   "prices": {
-   "9ct": 32.81,
-   "14ct": 51.18,
-   "18ct": 65.62,
-   "22ct": 80.14,
-   "24ct": 87.49
+   "9ct": 32.92,
+   "14ct": 51.36,
+   "18ct": 65.84,
+   "22ct": 80.43,
+   "24ct": 87.8
   },
   "tomorrow": {
    "9ct": [
-    32.25,
-    33.49
+    32.37,
+    33.59
    ],
    "14ct": [
-    50.3,
-    52.25
+    50.5,
+    52.4
    ],
    "18ct": [
-    64.49,
-    66.99
+    64.74,
+    67.17
    ],
    "22ct": [
-    78.76,
-    81.81
+    79.08,
+    82.06
    ],
    "24ct": [
-    85.99,
-    89.32
+    86.33,
+    89.58
    ]
   }
  },
@@ -104,23 +103,8 @@
  "news_status": [
   "OpenAI news read failed: 404 Client Error: Not Found for url: https://api.openai.com/v1/chat/completions {\n    \"error\": {\n        \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n        \"type\": \"invalid_request_error\",\n        \"param\": null,\n        \"code\": \"model_not_found\"\n    }\n}\n"
  ],
- "events": [
-  {
-   "when_utc": "2026-12-23T13:30:00+00:00",
-   "country": "USD",
-   "title": "Core PCE Price Index m/m"
-  },
-  {
-   "when_utc": "2026-12-23T13:30:00+00:00",
-   "country": "USD",
-   "title": "Final GDP q/q"
-  }
- ],
+ "events": [],
  "spark": [
-  [
-   "2026-08-18",
-   104.99
-  ],
   [
    "2026-08-19",
    107.45
@@ -475,7 +459,11 @@
   ],
   [
    "2026-12-23",
-   90.85
+   90.91
+  ],
+  [
+   "2026-12-24",
+   91.61
   ]
  ]
 }
