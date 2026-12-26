@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-25T02:30+00:00",
+ "generated_utc": "2026-12-26T02:17+00:00",
  "price_date": "2026-12-24",
  "selftest": false,
  "call": "NO STRONG VIEW",
  "strength": "",
  "prob_up_tomorrow": 0.5052,
- "prob_up_5d": 0.5403,
+ "prob_up_5d": 0.5402,
  "backtest_right_tomorrow": null,
  "backtest_right_5d": 0.5382585751978892,
  "price": {
