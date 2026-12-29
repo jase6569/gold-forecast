@@ -1,48 +1,48 @@
 {
- "generated_utc": "2026-12-26T02:17+00:00",
- "price_date": "2026-12-24",
+ "generated_utc": "2026-12-29T04:12+00:00",
+ "price_date": "2026-12-29",
  "selftest": false,
  "call": "NO STRONG VIEW",
  "strength": "",
- "prob_up_tomorrow": 0.5052,
- "prob_up_5d": 0.5402,
+ "prob_up_tomorrow": 0.5054,
+ "prob_up_5d": 0.5385,
  "backtest_right_tomorrow": null,
- "backtest_right_5d": 0.5382585751978892,
+ "backtest_right_5d": 0.5373134328358209,
  "price": {
-  "per_oz": 2860.11,
-  "per_gram": 91.95,
-  "change_pct": 1.15
+  "per_oz": 2834.59,
+  "per_gram": 91.13,
+  "change_pct": 0.59
  },
  "today": [
-  "Gold rose 0.8% in dollars and the pound weakened 0.4%, so in pounds gold rose 1.1%."
+  "Gold rose 0.5% in dollars and the pound weakened 0.0%, so in pounds gold rose 0.6%."
  ],
  "reasons": [
-  "Today's move +1.1%, pointing down",
-  "Gold in dollars, today +0.8%, pointing up",
-  "Close within day's range +0.45, pointing up"
+  "Close within day's range +0.73, pointing down",
+  "Today's move +0.6%, pointing down",
+  "Gold in dollars, today +0.5%, pointing up"
  ],
  "levels": {
   "high_20d": 95.87,
-  "low_20d": 87.07,
-  "sma50": 94.08,
-  "sma200": 103.06,
+  "low_20d": 88.8,
+  "sma50": 93.67,
+  "sma200": 102.74,
   "high_52w": 130.32
  },
  "ranges": {
   "h1": {
-   "lo": 90.4,
-   "hi": 93.83
+   "lo": 89.65,
+   "hi": 92.92
   },
   "h5": {
-   "lo": 88.79,
-   "hi": 96.52
+   "lo": 88.11,
+   "hi": 95.5
   }
  },
  "ranges_hit": {
-  "h1": 0.7518339970656047,
-  "h5": 0.7457520453115167
+  "h1": 0.7520418848167539,
+  "h5": 0.7459652064556697
  },
- "atr_pct": 0.02526,
+ "atr_pct": 0.02493,
  "plan": {
   "window_days": 5,
   "rule": {
@@ -50,25 +50,25 @@
    "take_profit_ranges": 1.5,
    "protect_ranges": 3.0
   },
-  "rule_per_10k": 22.923029986130494,
-  "wait_per_10k": 24.42118194966314,
-  "beats_sell_now": 0.5361098803721754,
+  "rule_per_10k": 22.97361946195009,
+  "wait_per_10k": 23.941042988049333,
+  "beats_sell_now": 0.535635236830456,
   "firm": {
    "top_share": 0.1,
    "firm_up_days": 206,
    "firm_up_right": 0.5776699029126213,
    "firm_down_days": 496,
    "firm_down_right": 0.532258064516129,
-   "all_days_up_rate": 0.5227976980965029,
-   "current_hi": 0.59769704324008,
-   "current_lo": 0.4810102911865065
+   "all_days_up_rate": 0.5227775320654577,
+   "current_hi": 0.5976695569809233,
+   "current_lo": 0.4810262742395781
   }
  },
- "rsi14": 48.1,
+ "rsi14": 46.2,
  "mastermelt": {
   "date": "2026-12-24",
   "ok": true,
-  "pct_of_spot": 95.5,
+  "pct_of_spot": 96.3,
   "prices": {
    "9ct": 32.92,
    "14ct": 51.36,
@@ -78,24 +78,24 @@
   },
   "tomorrow": {
    "9ct": [
-    32.36,
-    33.59
+    32.38,
+    33.57
    ],
    "14ct": [
-    50.49,
-    52.41
+    50.52,
+    52.37
    ],
    "18ct": [
-    64.73,
-    67.18
+    64.77,
+    67.13
    ],
    "22ct": [
-    79.07,
-    82.07
+    79.12,
+    82.01
    ],
    "24ct": [
-    86.32,
-    89.59
+    86.37,
+    89.52
    ]
   }
  },
@@ -105,14 +105,6 @@
  ],
  "events": [],
  "spark": [
-  [
-   "2026-08-19",
-   107.45
-  ],
-  [
-   "2026-08-20",
-   107.72
-  ],
   [
    "2026-08-21",
    110.3
@@ -464,6 +456,14 @@
   [
    "2026-12-24",
    91.95
+  ],
+  [
+   "2026-12-28",
+   90.6
+  ],
+  [
+   "2026-12-29",
+   91.13
   ]
  ]
 }
