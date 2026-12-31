@@ -1,49 +1,48 @@
 {
- "generated_utc": "2026-12-30T02:40+00:00",
- "price_date": "2026-12-30",
+ "generated_utc": "2026-12-31T02:36+00:00",
+ "price_date": "2026-12-31",
  "selftest": false,
  "call": "NO STRONG VIEW",
  "strength": "",
- "prob_up_tomorrow": 0.4964,
- "prob_up_5d": 0.5352,
+ "prob_up_tomorrow": 0.4836,
+ "prob_up_5d": 0.5259,
  "backtest_right_tomorrow": null,
  "backtest_right_5d": 0.5373134328358209,
  "price": {
-  "per_oz": 2799.65,
-  "per_gram": 90.01,
-  "change_pct": 0.37
+  "per_oz": 2790.33,
+  "per_gram": 89.71,
+  "change_pct": 0.54
  },
  "today": [
-  "Gold rose 0.0% in dollars and the pound weakened 0.4%, so in pounds gold rose 0.4%."
+  "Gold rose 0.2% in dollars and the pound weakened 0.3%, so in pounds gold rose 0.5%."
  ],
  "reasons": [
-  "Close within day's range +0.88, pointing down",
-  "Today's move +0.4%, pointing down",
-  "Down days in a row: 0, pointing down",
-  "Big announcement due: USD FOMC Meeting Minutes. Expect a bigger swing either way"
+  "Close within day's range +1.00, pointing down",
+  "Today's move +0.5%, pointing down",
+  "Down days in a row: 0, pointing down"
  ],
  "levels": {
   "high_20d": 95.87,
-  "low_20d": 88.8,
-  "sma50": 93.43,
-  "sma200": 102.58,
+  "low_20d": 0.0,
+  "sma50": 93.22,
+  "sma200": 102.42,
   "high_52w": 130.32
  },
  "ranges": {
   "h1": {
-   "lo": 88.58,
-   "hi": 91.74
+   "lo": 88.32,
+   "hi": 91.39
   },
   "h5": {
-   "lo": 87.09,
-   "hi": 94.23
+   "lo": 86.87,
+   "hi": 93.81
   }
  },
  "ranges_hit": {
   "h1": 0.7520418848167539,
   "h5": 0.7459652064556697
  },
- "atr_pct": 0.02419,
+ "atr_pct": 0.09313,
  "plan": {
   "window_days": 5,
   "rule": {
@@ -65,11 +64,11 @@
    "current_lo": 0.4810262742395781
   }
  },
- "rsi14": 43.3,
+ "rsi14": 42.8,
  "mastermelt": {
   "date": "2026-12-24",
   "ok": true,
-  "pct_of_spot": 97.5,
+  "pct_of_spot": 97.9,
   "prices": {
    "9ct": 32.92,
    "14ct": 51.36,
@@ -79,24 +78,24 @@
   },
   "tomorrow": {
    "9ct": [
-    32.4,
-    33.55
+    32.41,
+    33.54
    ],
    "14ct": [
-    50.54,
-    52.35
+    50.56,
+    52.32
    ],
    "18ct": [
-    64.79,
-    67.1
+    64.82,
+    67.07
    ],
    "22ct": [
-    79.15,
-    81.97
+    79.18,
+    81.93
    ],
    "24ct": [
-    86.4,
-    89.49
+    86.44,
+    89.44
    ]
   }
  },
@@ -104,18 +103,8 @@
  "news_status": [
   "OpenAI news read failed: 404 Client Error: Not Found for url: https://api.openai.com/v1/chat/completions {\n    \"error\": {\n        \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations\",\n        \"type\": \"invalid_request_error\",\n        \"param\": null,\n        \"code\": \"model_not_found\"\n    }\n}\n"
  ],
- "events": [
-  {
-   "when_utc": "2026-12-30T19:00:00+00:00",
-   "country": "USD",
-   "title": "FOMC Meeting Minutes"
-  }
- ],
+ "events": [],
  "spark": [
-  [
-   "2026-08-24",
-   110.75
-  ],
   [
    "2026-08-25",
    110.6
@@ -470,7 +459,11 @@
   ],
   [
    "2026-12-30",
-   90.01
+   89.23
+  ],
+  [
+   "2026-12-31",
+   89.71
   ]
  ]
 }
