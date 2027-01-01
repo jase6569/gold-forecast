@@ -267,10 +267,10 @@
  },
  {
   "date": "2026-12-31",
-  "call": "NO STRONG VIEW",
-  "strength": "",
-  "close": 2790.33,
-  "p1": 0.4836,
-  "p5": 0.5259
+  "call": "LOCK IN",
+  "strength": "Strong",
+  "close": 2825.72,
+  "p1": 0.4607,
+  "p5": 0.5206
  }
 ]
