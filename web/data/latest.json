@@ -1,48 +1,48 @@
 {
- "generated_utc": "2027-01-01T02:42+00:00",
+ "generated_utc": "2027-01-02T02:41+00:00",
  "price_date": "2026-12-31",
  "selftest": false,
  "call": "LOCK IN",
  "strength": "Strong",
- "prob_up_tomorrow": 0.4607,
- "prob_up_5d": 0.5206,
+ "prob_up_tomorrow": 0.4644,
+ "prob_up_5d": 0.5243,
  "backtest_right_tomorrow": 0.5261538461538462,
  "backtest_right_5d": 0.5373134328358209,
  "price": {
-  "per_oz": 2825.72,
-  "per_gram": 90.85,
-  "change_pct": 1.8
+  "per_oz": 2831.86,
+  "per_gram": 91.05,
+  "change_pct": 2.02
  },
  "today": [
-  "Gold rose 1.6% in dollars and the pound weakened 0.2%, so in pounds gold rose 1.8%."
+  "Gold rose 1.8% in dollars and the pound weakened 0.2%, so in pounds gold rose 2.0%."
  ],
  "reasons": [
-  "Today's move +1.8%, pointing down",
-  "Close within day's range +1.00, pointing down",
-  "Gold in dollars, today +1.6%, pointing up"
+  "Today's move +2.0%, pointing down",
+  "Close within day's range +0.89, pointing down",
+  "Gold in dollars, today +1.8%, pointing up"
  ],
  "levels": {
   "high_20d": 95.87,
-  "low_20d": 0.0,
-  "sma50": 93.24,
-  "sma200": 102.42,
+  "low_20d": 89.0,
+  "sma50": 93.25,
+  "sma200": 102.43,
   "high_52w": 130.32
  },
  "ranges": {
   "h1": {
-   "lo": 89.39,
-   "hi": 92.61
+   "lo": 89.57,
+   "hi": 92.83
   },
   "h5": {
-   "lo": 87.87,
-   "hi": 95.14
+   "lo": 88.04,
+   "hi": 95.39
   }
  },
  "ranges_hit": {
   "h1": 0.7520418848167539,
   "h5": 0.7459652064556697
  },
- "atr_pct": 0.09286,
+ "atr_pct": 0.0231,
  "plan": {
   "window_days": 5,
   "rule": {
@@ -64,11 +64,11 @@
    "current_lo": 0.4810262742395781
   }
  },
- "rsi14": 46.6,
+ "rsi14": 47.2,
  "mastermelt": {
   "date": "2026-12-24",
   "ok": true,
-  "pct_of_spot": 96.6,
+  "pct_of_spot": 96.4,
   "prices": {
    "9ct": 32.92,
    "14ct": 51.36,
@@ -83,19 +83,19 @@
    ],
    "14ct": [
     50.53,
-    52.35
+    52.37
    ],
    "18ct": [
-    64.78,
-    67.11
+    64.77,
+    67.13
    ],
    "22ct": [
-    79.14,
-    81.99
+    79.13,
+    82.0
    ],
    "24ct": [
-    86.39,
-    89.5
+    86.38,
+    89.52
    ]
   }
  },
@@ -463,7 +463,7 @@
   ],
   [
    "2026-12-31",
-   90.85
+   91.05
   ]
  ]
 }
